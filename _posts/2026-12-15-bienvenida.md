@@ -5,7 +5,7 @@ subtitle: Proyectos académicos, investigación y divulgación cultural
 tags: [presentación, ciencias-sociales, puno]
 ---
 
-¡Hola! Este es mi espacio digital donde compartiré avances de mis investigaciones en **Ciencias Sociales**, proyectos de cartografía e historia regional de **Puno**, y actividades culturales junto a **Aura Puneña**.
+¡Hola! Este es mi espacio digital donde compartiré avances de mis investigaciones en Ciencias Sociales, proyectos de cartografía e historia regional de **Puno**, y actividades culturales junto a **Aura Puneña**.
 
 ### ¿Qué encontrarás aquí?
 * **Investigación histórica y geográfica:** Estudios y materiales sobre las provincias de la región Puno.

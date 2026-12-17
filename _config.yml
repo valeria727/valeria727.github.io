@@ -27,6 +27,7 @@ navbar-links:
 
 # Imagen circular en la barra de navegación
 avatar: "/assets/img/avatar-icon.png"
+avatar: "/assets/img/path.jpg"
 
 round-avatar: true
 
